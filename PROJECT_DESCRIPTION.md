@@ -2,24 +2,6 @@
 
 ---
 
-## 📞 LIÊN HỆ & HỖ TRỢ
-
-**Liên hệ với mình qua Zalo để được hướng dẫn cài đặt sau khi mua thành công.**
-
-**Thông tin liên hệ sẽ hiển thị sau khi mua thành công. Cảm ơn!**
-
-**Sẵn sàng nhận phát triển thêm chức năng theo yêu cầu (có tính phí)**
-
----
-
-## ✅ THÔNG TIN DỰ ÁN
-
--   ✅ **Sản phẩm đã deploy được lên server** → có thể check thử
--   ✅ **ĐATN đã bảo vệ và đạt được điểm số cao** (9/10)
--   ✅ **Code sạch, có comment, dễ đọc và bảo trì**
--   ✅ **Đầy đủ tài liệu hướng dẫn cài đặt và sử dụng**
-
----
 
 ## 🔐 TÀI KHOẢN DEMO
 
